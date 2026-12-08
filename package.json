@@ -1,0 +1,12 @@
+{
+  "name": "vouch-api",
+  "version": "0.1.0",
+  "description": "Milestone escrow coordination API with wallet-signature login and portable reputation.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  }
+}
